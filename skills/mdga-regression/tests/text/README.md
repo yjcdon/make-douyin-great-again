@@ -7,6 +7,7 @@
 | 播放器与下载 | [PLAYER-01 下载当前视频](player-download.md#player-01-下载当前视频) |
 | 播放器与下载 | [PLAYER-02 切换作品后下载](player-download.md#player-02-切换作品后下载) |
 | 播放器与下载 | [PLAYER-03 下载开关与清屏](player-download.md#player-03-下载开关与清屏) |
+| 播放器与下载 | [PLAYER-04 播完自动暂停](../播放器与视频下载/PLAYER-04.md) |
 | 豆包草稿 | [DOUBAO-01 填写草稿并等待发送](doubao.md#doubao-01-填写草稿并等待发送) |
 | 豆包草稿 | [DOUBAO-02 切换作品和草稿隔离](doubao.md#doubao-02-切换作品和草稿隔离) |
 | 豆包草稿 | [DOUBAO-03 提示词和按钮设置](doubao.md#doubao-03-提示词和按钮设置) |
